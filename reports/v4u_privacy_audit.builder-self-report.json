@@ -1,0 +1,36 @@
+{
+  "kind": "blend_privacy_raw_and_expanded_scan",
+  "compressed_bytes": 6932544,
+  "expanded_bytes": 48555371,
+  "storage": "zstd_frame_decompressed",
+  "sha256_compressed": "0511351657B5268F58CBA0221377ADB939DB86063D53FEB8EA45B1955A4DBB4C",
+  "sha256_expanded": "258747E525754CB184D33D8D10FAD312AC839E82B667320F655995343F3F0AB3",
+  "encodings": [
+    "utf-8",
+    "utf-16-le",
+    "utf-16-be"
+  ],
+  "raw_compressed_layer": {
+    "total_hits": 0,
+    "categories": {
+      "account_name": {},
+      "windows_user_root": {},
+      "documents": {},
+      "workspace_or_project_path": {},
+      "machine_appdata": {},
+      "drive_rooted_path": {}
+    }
+  },
+  "expanded_layer": {
+    "total_hits": 0,
+    "categories": {
+      "account_name": {},
+      "windows_user_root": {},
+      "documents": {},
+      "workspace_or_project_path": {},
+      "machine_appdata": {},
+      "drive_rooted_path": {}
+    }
+  },
+  "total_hits_both_layers": 0
+}

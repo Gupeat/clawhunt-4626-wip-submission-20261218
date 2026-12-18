@@ -1,0 +1,366 @@
+{
+  "schema": "clawhunt-4626-wip-manifest-v1",
+  "project": 4626,
+  "status": "WIP_NOT_PASS",
+  "rights": "OPEN",
+  "created_local": "2026-12-18",
+  "source_snapshot_sha256": "0511351657b5268f58cba0221377adb939db86063d53feb8ea45b1955a4dbb4c",
+  "public_files": [
+    {
+      "path": "core/4626_rooftop_courier_v4u_WIP_UNVERIFIED.blend",
+      "bytes": 6932544,
+      "sha256": "0511351657b5268f58cba0221377adb939db86063d53feb8ea45b1955a4dbb4c"
+    },
+    {
+      "path": "preview/frames/frame_0001.jpg",
+      "bytes": 47217,
+      "sha256": "b43503bf42ba1691dde1e3a82c30eec123da4d411626e882df140afdc755551b"
+    },
+    {
+      "path": "preview/frames/frame_0091.jpg",
+      "bytes": 46799,
+      "sha256": "f79ddd5c0b9459acf5e5ef8f2d5f51b939dbc85fabbca59128c03689b7fa3d27"
+    },
+    {
+      "path": "preview/frames/frame_0111.jpg",
+      "bytes": 51303,
+      "sha256": "65e3d15fa0b34d958652401eb2eaa66bfd63e802226c6d65e7ec1efe634a312d"
+    },
+    {
+      "path": "preview/frames/frame_0126.jpg",
+      "bytes": 50862,
+      "sha256": "7b6e80e68263dfa8675361332edcc03c28b23008591d9a9c8b4e78a4d8c5fef8"
+    },
+    {
+      "path": "preview/frames/frame_0180.jpg",
+      "bytes": 52565,
+      "sha256": "0a10289623be9c4d9f5b45ca8a33d3f47d060a398454d44249adb6352d057c30"
+    },
+    {
+      "path": "preview/frames/frame_0185.jpg",
+      "bytes": 48111,
+      "sha256": "2754778ae444cdb913afc61468aec351655f5270340cb55b21e5785d07283a08"
+    },
+    {
+      "path": "preview/frames/frame_0195.jpg",
+      "bytes": 45556,
+      "sha256": "76f6c044d9d08756054e3f97b2a6cd7a27bcd5f7d10f27576511983a7d18ab12"
+    },
+    {
+      "path": "preview/frames/frame_0271.jpg",
+      "bytes": 38502,
+      "sha256": "0249e4c781c9e4ee1fa1f900f6cb58c4bf037358f624921b4835566056cad01b"
+    },
+    {
+      "path": "preview/frames/frame_0286.jpg",
+      "bytes": 36841,
+      "sha256": "ee428e685bb62c379546cccfb3b6e5f699829eb012a3dd6dde84db2e296e918b"
+    },
+    {
+      "path": "preview/frames/frame_0300.jpg",
+      "bytes": 36856,
+      "sha256": "dffbce9309c8699b0ed9c73a7c4d20495f0ba5c966b938bbbd8f07e7a1375493"
+    },
+    {
+      "path": "preview/frames/frame_0307.jpg",
+      "bytes": 36292,
+      "sha256": "14f97067d5b9ffbc6b060d98d13dd1d03ae03bc5eda65ee22f4797bb92499630"
+    },
+    {
+      "path": "preview/frames/frame_0315.jpg",
+      "bytes": 36478,
+      "sha256": "e5a2fbe539dbc28291fc6469258b1de231b17c773cbd7704a1e1a439f3f59655"
+    },
+    {
+      "path": "preview/frames/frame_0320.jpg",
+      "bytes": 37100,
+      "sha256": "3b25f2b22b3382bead71cc0c733443fbbb4c430b8ca06f4fb62712d701f29964"
+    },
+    {
+      "path": "preview/frames/frame_0328.jpg",
+      "bytes": 36556,
+      "sha256": "edd91496912ee45107093fef742c48a120b13f4c6e2cec83b35d38c8801a38d8"
+    },
+    {
+      "path": "preview/frames/frame_0341.jpg",
+      "bytes": 35253,
+      "sha256": "0a68b7ee3486c3ce1a8fcbf7212fc8bdea3b5cbeddbdfce1aa7caf8ce42ee38a"
+    },
+    {
+      "path": "preview/frames/frame_0354.jpg",
+      "bytes": 33824,
+      "sha256": "e8ad048ccad62bc93fe422585848dac015f1bebaf5c2d7dc3eaf50f4f90c004c"
+    },
+    {
+      "path": "preview/frames/frame_0360.jpg",
+      "bytes": 33900,
+      "sha256": "1f7f96fe487532b88dbc9993eeafa93fed4ce1c56d31c16be0a89d0a1121bc10"
+    },
+    {
+      "path": "preview/frames/frame_0361.jpg",
+      "bytes": 45315,
+      "sha256": "cacce9c5fe17203e0ba9ca421173ae221c41f109a1e961b30fe75ffd286bed8d"
+    },
+    {
+      "path": "preview/frames/frame_0430.jpg",
+      "bytes": 46508,
+      "sha256": "54d3b0fe0c999908e9778f966c0b51a07d919983412e9d180869526fee676139"
+    },
+    {
+      "path": "preview/frames/frame_0436.jpg",
+      "bytes": 46052,
+      "sha256": "8c87122fad220ffb416f1c28d596c2e1f1ef96c4e1b11e4b2ac9116b83efc42b"
+    },
+    {
+      "path": "preview/frames/frame_0451.jpg",
+      "bytes": 48420,
+      "sha256": "231703ad6467f66f8563b7820d1d95d8fe2985207a96309acf684723fe010fbb"
+    },
+    {
+      "path": "preview/frames/frame_0462.jpg",
+      "bytes": 49471,
+      "sha256": "4b44dab6ce704cacd3e3e8ee52a2bd7d3337c7c9bd7a593dbab1c4f9c8c7c45d"
+    },
+    {
+      "path": "preview/frames/frame_0463.jpg",
+      "bytes": 49913,
+      "sha256": "81d2aa2cb16d2b5a2aede6111561099beba9dbbb757f6e024cca7907eb095eea"
+    },
+    {
+      "path": "preview/frames/frame_0464.jpg",
+      "bytes": 50250,
+      "sha256": "80876a77e9537bcc565c8d2c834267508e3895f5f2a03ee5972e8bb0bee7f9dc"
+    },
+    {
+      "path": "preview/frames/frame_0465.jpg",
+      "bytes": 49850,
+      "sha256": "5d21b4c4ae33c499c25df28cc812adcf7867c2995db328fd5fe528ea518ba06f"
+    },
+    {
+      "path": "preview/frames/frame_0466.jpg",
+      "bytes": 49996,
+      "sha256": "2ae4f0c1ba05b40617464563e5e3bbb798a66c6b8b2fec186cc528e2aefd679e"
+    },
+    {
+      "path": "preview/frames/frame_0467.jpg",
+      "bytes": 49852,
+      "sha256": "1b59414a01c52a3bdd4db093a44b6b9d96aa20bafe8a2bf5a7b3064fabd8dc0f"
+    },
+    {
+      "path": "preview/frames/frame_0468.jpg",
+      "bytes": 49823,
+      "sha256": "ba4ffe25647e4067649198a32174b68590c411844e1a41649bd9a151c76a635d"
+    },
+    {
+      "path": "preview/frames/frame_0469.jpg",
+      "bytes": 49987,
+      "sha256": "197ee55dc1480989ac9e9ed0c4721fc9f28cd0a87d7fe30fe8af430870124a44"
+    },
+    {
+      "path": "preview/frames/frame_0470.jpg",
+      "bytes": 49995,
+      "sha256": "8614f63b1b1215b456dff30f444c166b5520aae580c0ad501d03588020d2b5fc"
+    },
+    {
+      "path": "preview/frames/frame_0471.jpg",
+      "bytes": 50280,
+      "sha256": "aaf1d1e884096c1376dce38116035bb6558159431232a4144e8f6c6f73ce7a05"
+    },
+    {
+      "path": "preview/frames/frame_0472.jpg",
+      "bytes": 49492,
+      "sha256": "c706125b014dcb8283a15a575d55a426ba6464b6f3d575ac0cf0131220cb4bd4"
+    },
+    {
+      "path": "preview/frames/frame_0476.jpg",
+      "bytes": 49143,
+      "sha256": "261ee4f15110ba47d23025f5e5efc3376b1ad25d62737d77ae836d2046400ee5"
+    },
+    {
+      "path": "preview/frames/frame_0490.jpg",
+      "bytes": 50503,
+      "sha256": "ebca1196a6cca1261c9db9ee4bbdfb860f8b874c6897d5dd7fb99dea484cd8a1"
+    },
+    {
+      "path": "preview/frames/frame_0496.jpg",
+      "bytes": 53841,
+      "sha256": "785d83775c42731a65e243a31edd98f99a32f63571d2c8f611d4ffa5d5b1d8bf"
+    },
+    {
+      "path": "preview/frames/frame_0500.jpg",
+      "bytes": 56028,
+      "sha256": "e8d13fa4384f2736cca0de2f66899940562de06bb7cd937d6329fde440fc4e1c"
+    },
+    {
+      "path": "preview/frames/frame_0507.jpg",
+      "bytes": 57176,
+      "sha256": "96855b7627f62a560d7d15a3d2775171f1b37db609953c54e731e3e2dc34ee93"
+    },
+    {
+      "path": "preview/frames/frame_0508.jpg",
+      "bytes": 57183,
+      "sha256": "e04b6e6fbe1cb0a179b46ed6e64332e1f4de64f2068a6a3e1f596cc84a2548aa"
+    },
+    {
+      "path": "preview/frames/frame_0509.jpg",
+      "bytes": 57763,
+      "sha256": "6aac434a282a9062db68e1ecc9648e1b7a28af91059de18a9d46cc23f98677af"
+    },
+    {
+      "path": "preview/frames/frame_0510.jpg",
+      "bytes": 58559,
+      "sha256": "d85b8dcc0d4bdde10d8eb64932c50d10943eeb87dd835dced0aaf5bb40a1b731"
+    },
+    {
+      "path": "preview/frames/frame_0511.jpg",
+      "bytes": 58991,
+      "sha256": "9c26d52ba9602ffee5278598ed675db7b1021e317cf416f7889301956cbf1513"
+    },
+    {
+      "path": "preview/frames/frame_0512.jpg",
+      "bytes": 59210,
+      "sha256": "c368df7c5dec19a69a59de0ef7cc90ef16c5c5ae0c9a795be0f597b5a05456d2"
+    },
+    {
+      "path": "preview/frames/frame_0513.jpg",
+      "bytes": 60657,
+      "sha256": "bfd45fdfba550992bd11e5470d54bb18e59af24ade0b5e00fa694e459dcb8cd1"
+    },
+    {
+      "path": "preview/frames/frame_0514.jpg",
+      "bytes": 61789,
+      "sha256": "dbffa8e3c644de3804743d8bdf5ea1e098c4c10f88e807f40cd97f9548997a47"
+    },
+    {
+      "path": "preview/frames/frame_0515.jpg",
+      "bytes": 61882,
+      "sha256": "70b5b7aba7d898b5fbd0a9ff738a206e2ad445fb5a7efcb7999c398158866ce3"
+    },
+    {
+      "path": "preview/frames/frame_0516.jpg",
+      "bytes": 62599,
+      "sha256": "79e505c8404c3add04c9ab8322286da3077337ac2f8d010ba25d1958e106e0d3"
+    },
+    {
+      "path": "preview/frames/frame_0517.jpg",
+      "bytes": 63205,
+      "sha256": "012a8de97ec924fe5165e4a971b5775759b6efb36c80e352632b98bdb68076ca"
+    },
+    {
+      "path": "preview/frames/frame_0518.jpg",
+      "bytes": 63667,
+      "sha256": "621f7ac7dc95f735232da21be65ca839eef50c69888cfa0e051249ed161b1e96"
+    },
+    {
+      "path": "preview/frames/frame_0523.jpg",
+      "bytes": 62755,
+      "sha256": "be4a47ae01c6a9bc7a5b328d6d3f2e3e31ba118c3b538b7bb0f9e0801160055f"
+    },
+    {
+      "path": "preview/frames/frame_0530.jpg",
+      "bytes": 62325,
+      "sha256": "bfbdebda71de6c16d59505ec5b6af8036c769b674c9b70f89dd49b8583e86c66"
+    },
+    {
+      "path": "preview/frames/frame_0541.jpg",
+      "bytes": 64275,
+      "sha256": "8ccb232ab16eedc96d884f6000438045b026d0bb144f8aee17790b910a5601ff"
+    },
+    {
+      "path": "preview/frames/frame_0560.jpg",
+      "bytes": 64236,
+      "sha256": "a144244deb030616d9c956accf0740e5ce495a1d314d8bfaa375f8d08ab7133a"
+    },
+    {
+      "path": "preview/frames/frame_0575.jpg",
+      "bytes": 64877,
+      "sha256": "7259fba81bde28acef3669bdef33ad4961777680976ba917a29a5eb0d91120bf"
+    },
+    {
+      "path": "preview/frames/frame_0600.jpg",
+      "bytes": 64452,
+      "sha256": "cfd1c75f3a7417c9f281850b967d050169e9ae8f965a8d64e186a3c4182b1c50"
+    },
+    {
+      "path": "preview/frames/frame_0631.jpg",
+      "bytes": 64509,
+      "sha256": "e62b28db09c4ab6f22f0eab2b544d5147a7012b882578d68691ddf941a9a2ceb"
+    },
+    {
+      "path": "preview/frames/frame_0646.jpg",
+      "bytes": 64371,
+      "sha256": "b15c00daf34ae449a8fd5671f88cba79537652711c3ff96f372dcfd3c385df19"
+    },
+    {
+      "path": "preview/frames/frame_0660.jpg",
+      "bytes": 64532,
+      "sha256": "66f6347ef92c2befbcb0a6a0374e70e7ead10fc13abd5186afe4aab110eb1872"
+    },
+    {
+      "path": "preview/frames/frame_0674.jpg",
+      "bytes": 64582,
+      "sha256": "a5292a65330518cb1de6ee1cc127db076c05897a3d83276a42b855b1434393b1"
+    },
+    {
+      "path": "preview/frames/frame_0700.jpg",
+      "bytes": 64170,
+      "sha256": "ec64b9a3c341310008e64eb9f91a7ea75c17a71dd8204cec82c9b54878186cb8"
+    },
+    {
+      "path": "preview/frames/frame_0720.jpg",
+      "bytes": 64229,
+      "sha256": "708384ec9dd194a065823990e6e56588ec193a3b64dfdffb0a86592ef85084cc"
+    },
+    {
+      "path": "preview/sheets/keyframes_1_of_4.jpg",
+      "bytes": 157456,
+      "sha256": "ffc8834171cbe166a3cbb4f5ac28662c6873686ec74a68f369cd187c487f206a"
+    },
+    {
+      "path": "preview/sheets/keyframes_2_of_4.jpg",
+      "bytes": 201719,
+      "sha256": "87757361adcc46c723f9ede2435bba94fedc37930391e896d38c866eb5d0cf33"
+    },
+    {
+      "path": "preview/sheets/keyframes_3_of_4.jpg",
+      "bytes": 230314,
+      "sha256": "66196bbe2e1517fb6425ecf9aa6467e7e1583387cc346eca80ea4a195529028e"
+    },
+    {
+      "path": "preview/sheets/keyframes_4_of_4.jpg",
+      "bytes": 263955,
+      "sha256": "dd980e353e68491c6f7a889a96058cc0f84439f06c0d0b134127ce486d28114b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4076,
+      "sha256": "972a6dc2846070011dee6ba13567a455ee008d5c1dec0a92774a7e3e3081081a"
+    },
+    {
+      "path": "reports/ART-GATE1-v4u-PREREVIEW.public.md",
+      "bytes": 14505,
+      "sha256": "c2a406db290679f18840ecf5078d4916fa4b36631ff26439a17d15a0189abbf4"
+    },
+    {
+      "path": "reports/ART-WIP-PUBLIC-NOTE.md",
+      "bytes": 1058,
+      "sha256": "3ab6ced2df40a781b8a1fe43e839dd10d4023b5ad2a4af42b0db08bde87f57b3"
+    },
+    {
+      "path": "reports/QA-GATE1-v4u-PREREVIEW.public.md",
+      "bytes": 8729,
+      "sha256": "18d7912346743fd97e97fbceae203954bdcd1e74fcae468596b81723d8d9ac1d"
+    },
+    {
+      "path": "reports/v4u_privacy_audit.builder-self-report.json",
+      "bytes": 976,
+      "sha256": "07cb04abcfaee4ee152f55d329700d9365f3a5f1cc34d2a1e04be53fc76efc57"
+    }
+  ],
+  "scope": {
+    "preview": "60 non-contiguous key stills re-encoded to JPEG, not a film",
+    "internal_intercast": "nine actor/prop pairs, 720 frames in six shards, Builder internal measurement only",
+    "independent_art": "60 stills only, 3 Major + 1 Minor, NOT PASS",
+    "independent_qa": "8-frame limited ENV/character check, Major AC-23, NOT PASS"
+  }
+}
